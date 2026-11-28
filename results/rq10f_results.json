@@ -1,0 +1,273 @@
+{
+ "n_seeds": 5,
+ "n_items": 150,
+ "delta": 0.3,
+ "std": "population (ddof=0)",
+ "up": {
+  "mean": {
+   "median_price_per_seed": [
+    2.2,
+    2.2800000000000002,
+    2.32,
+    2.32,
+    2.2800000000000002
+   ],
+   "price_mean": 2.2800000000000002,
+   "price_std": 0.043817804600413165,
+   "all_finite": true,
+   "unreachable_share": 0.004,
+   "mae_mean": 0.11235918737038722,
+   "mae_std": 0.003494802512511987
+  },
+  "median": {
+   "median_price_per_seed": [
+    2.56,
+    2.68,
+    2.6,
+    2.49,
+    2.46
+   ],
+   "price_mean": 2.558,
+   "price_std": 0.07858753081755404,
+   "all_finite": true,
+   "unreachable_share": 0.2533333333333333,
+   "mae_mean": 0.2720890445636588,
+   "mae_std": 0.010772599656839542
+  },
+  "trimmed_mean": {
+   "median_price_per_seed": [
+    1.74,
+    1.6500000000000001,
+    1.78,
+    1.9100000000000001,
+    1.75
+   ],
+   "price_mean": 1.766,
+   "price_std": 0.08404760555780279,
+   "all_finite": true,
+   "unreachable_share": 0.07333333333333333,
+   "mae_mean": 0.22882947112390198,
+   "mae_std": 0.003974660463170108
+  },
+  "capped_price cap=1": {
+   "median_price_per_seed": [
+    53.22,
+    53.34,
+    55.49,
+    61.17,
+    57.480000000000004
+   ],
+   "price_mean": 56.14000000000001,
+   "price_std": 2.9626137108978625,
+   "all_finite": true,
+   "unreachable_share": 0.002666666666666667,
+   "mae_mean": 0.1708633243446926,
+   "mae_std": 0.0077026053042353665
+  },
+  "schweppe b=5": {
+   "median_price_per_seed": [
+    7.58,
+    8.23,
+    7.92,
+    7.88,
+    8.42
+   ],
+   "price_mean": 8.006,
+   "price_std": 0.29200000000000004,
+   "all_finite": true,
+   "unreachable_share": 0.005333333333333334,
+   "mae_mean": 0.15234941303195967,
+   "mae_std": 0.0060694374882517615
+  },
+  "schweppe b=1": {
+   "median_price_per_seed": [
+    30.1,
+    30.880000000000003,
+    30.23,
+    32.85,
+    31.950000000000003
+   ],
+   "price_mean": 31.201999999999998,
+   "price_std": 1.0524523742193757,
+   "all_finite": true,
+   "unreachable_share": 0.008,
+   "mae_mean": 0.16709928461771795,
+   "mae_std": 0.007321831638439273
+  },
+  "schweppe b=0.5": {
+   "median_price_per_seed": [
+    44.15,
+    44.4,
+    42.96,
+    45.56,
+    44.120000000000005
+   ],
+   "price_mean": 44.238,
+   "price_std": 0.8281159339126379,
+   "all_finite": true,
+   "unreachable_share": 0.018666666666666668,
+   "mae_mean": 0.1811580202744111,
+   "mae_std": 0.004919435546623823
+  },
+  "mallows b=0.8": {
+   "median_price_per_seed": [
+    217.25,
+    233.25,
+    226.45999999999998,
+    249.78,
+    248.02
+   ],
+   "price_mean": 234.952,
+   "price_std": 12.482098221052425,
+   "all_finite": true,
+   "unreachable_share": 0.014666666666666666,
+   "mae_mean": 0.2964058747160886,
+   "mae_std": 0.018806695328465812
+  },
+  "mallows b=0.4": {
+   "median_price_per_seed": [
+    278.14,
+    256.15999999999997,
+    234.75,
+    290.0,
+    273.69
+   ],
+   "price_mean": 266.548,
+   "price_std": 19.258256826618553,
+   "all_finite": true,
+   "unreachable_share": 0.04266666666666667,
+   "mae_mean": 0.29677330824198456,
+   "mae_std": 0.02250128439672158
+  },
+  "price_weighted_mean": {
+   "median_price_per_seed": [
+    284.45,
+    268.51,
+    270.05,
+    296.95,
+    283.13
+   ],
+   "price_mean": 280.61800000000005,
+   "price_std": 10.450022775094794,
+   "all_finite": true,
+   "unreachable_share": 0.005333333333333334,
+   "mae_mean": 0.28669251183839034,
+   "mae_std": 0.015965506943314715
+  },
+  "mean + detector a=0.01": {
+   "median_price_per_seed": [
+    2.16,
+    2.24,
+    2.2700000000000005,
+    2.2800000000000002,
+    2.2600000000000002
+   ],
+   "price_mean": 2.242,
+   "price_std": 0.0430813184570761,
+   "all_finite": true,
+   "unreachable_share": 0.004,
+   "mae_mean": 0.11217956368734391,
+   "mae_std": 0.002446120707169781
+  },
+  "threshold (established+)": {
+   "median_price_per_seed": [
+    53.0,
+    52.5,
+    54.5,
+    61.0,
+    57.0
+   ],
+   "price_mean": 55.6,
+   "price_std": 3.120897306865447,
+   "all_finite": true,
+   "unreachable_share": 0.002666666666666667,
+   "mae_mean": 0.17731151863365852,
+   "mae_std": 0.006780195358222942
+  }
+ },
+ "down": {
+  "mean": {
+   "median_price_per_seed": [
+    0.46,
+    0.5,
+    0.49,
+    0.5,
+    0.5
+   ],
+   "price_mean": 0.49000000000000005,
+   "price_std": 0.01549193338482966,
+   "all_finite": true,
+   "unreachable_share": 0.0
+  },
+  "median": {
+   "median_price_per_seed": [
+    1.9100000000000001,
+    2.04,
+    1.79,
+    2.06,
+    2.29
+   ],
+   "price_mean": 2.018,
+   "price_std": 0.16726027621644057,
+   "all_finite": true,
+   "unreachable_share": 0.0
+  },
+  "trimmed_mean": {
+   "median_price_per_seed": [
+    0.71,
+    0.72,
+    0.79,
+    0.77,
+    0.77
+   ],
+   "price_mean": 0.752,
+   "price_std": 0.031240998703626646,
+   "all_finite": true,
+   "unreachable_share": 0.0
+  },
+  "capped_price cap=1": {
+   "median_price_per_seed": [
+    12.690000000000001,
+    13.31,
+    13.36,
+    13.330000000000002,
+    13.91
+   ],
+   "price_mean": 13.319999999999999,
+   "price_std": 0.3864712149694977,
+   "all_finite": true,
+   "unreachable_share": 0.0
+  },
+  "schweppe b=0.5": {
+   "median_price_per_seed": [
+    39.68000000000001,
+    42.45,
+    41.14,
+    42.07,
+    42.72
+   ],
+   "price_mean": 41.612,
+   "price_std": 1.104090575994558,
+   "all_finite": true,
+   "unreachable_share": 0.0
+  },
+  "price_weighted_mean": {
+   "median_price_per_seed": [
+    78.02000000000001,
+    80.83000000000001,
+    77.07000000000001,
+    84.55,
+    79.5
+   ],
+   "price_mean": 79.994,
+   "price_std": 2.6132937071825633,
+   "all_finite": true,
+   "unreachable_share": 0.0
+  }
+ },
+ "paired_pw_vs_mean_draw0": {
+  "n": 149,
+  "share_pw_higher": 1.0,
+  "wilcoxon_p": 1.6784509522955273e-26
+ }
+}

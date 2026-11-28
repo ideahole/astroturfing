@@ -1,0 +1,10 @@
+[Appliances gross+commission] draw 0 done
+[Appliances gross+commission] draw 1 done
+[Appliances gross+commission] draw 2 done
+  mean                              $9.45 unreachable 17.8%
+  median                  unreachable/cap unreachable 89.8%
+  trimmed_mean            unreachable/cap unreachable 71.1%
+  price_weighted_mean           $3,884.72 unreachable 18.7%
+  mallows b=0.8           unreachable/cap unreachable 56.2%
+  schweppe b=1                     $31.77 unreachable 18.9%
+  verified-only mean            $3,896.54 unreachable 18.7%

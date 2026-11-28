@@ -1,0 +1,125 @@
+{
+ "category": "Appliances",
+ "scenario": "gross",
+ "phi": 1.0,
+ "commission": 0.0,
+ "max_reviews_per_class": 40000,
+ "results": {
+  "mean": {
+   "per_draw_median": [
+    11.75,
+    9.350000000000001,
+    7.25
+   ],
+   "unreachable": [
+    0.21333333333333335,
+    0.13333333333333333,
+    0.18666666666666668
+   ],
+   "mae": [],
+   "price_mean": 9.450000000000001,
+   "price_std": 1.8384776310850235,
+   "unreachable_share": 0.17777777777777778
+  },
+  "median": {
+   "per_draw_median": [
+    null,
+    null,
+    null
+   ],
+   "unreachable": [
+    0.9066666666666666,
+    0.9066666666666666,
+    0.88
+   ],
+   "mae": [],
+   "price_mean": null,
+   "price_std": null,
+   "unreachable_share": 0.8977777777777778
+  },
+  "trimmed_mean": {
+   "per_draw_median": [
+    null,
+    null,
+    null
+   ],
+   "unreachable": [
+    0.7533333333333333,
+    0.6933333333333334,
+    0.6866666666666666
+   ],
+   "mae": [],
+   "price_mean": null,
+   "price_std": null,
+   "unreachable_share": 0.7111111111111111
+  },
+  "price_weighted_mean": {
+   "per_draw_median": [
+    4142.24,
+    2850.7000000000003,
+    2367.7
+   ],
+   "unreachable": [
+    0.22,
+    0.14666666666666667,
+    0.19333333333333333
+   ],
+   "mae": [],
+   "price_mean": 3120.213333333333,
+   "price_std": 749.0999624141552,
+   "unreachable_share": 0.18666666666666668
+  },
+  "mallows b=0.8": {
+   "per_draw_median": [
+    null,
+    null,
+    null
+   ],
+   "unreachable": [
+    0.5866666666666667,
+    0.5733333333333334,
+    0.5266666666666666
+   ],
+   "mae": [],
+   "price_mean": null,
+   "price_std": null,
+   "unreachable_share": 0.5622222222222223
+  },
+  "schweppe b=1": {
+   "per_draw_median": [
+    36.8,
+    29.1,
+    29.400000000000002
+   ],
+   "unreachable": [
+    0.22,
+    0.14666666666666667,
+    0.2
+   ],
+   "mae": [],
+   "price_mean": 31.76666666666667,
+   "price_std": 3.561210780369818,
+   "unreachable_share": 0.18888888888888888
+  },
+  "verified-only mean": {
+   "per_draw_median": [
+    4142.24,
+    2873.88,
+    2381.58
+   ],
+   "unreachable": [
+    0.22,
+    0.14666666666666667,
+    0.19333333333333333
+   ],
+   "mae": [
+    0.17906837066286144,
+    0.19690980785241113,
+    0.18818574380972494
+   ],
+   "price_mean": 3132.566666666667,
+   "price_std": 741.6962552300114,
+   "unreachable_share": 0.18666666666666668
+  }
+ }
+}

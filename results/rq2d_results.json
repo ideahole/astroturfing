@@ -1,0 +1,106 @@
+{
+ "n_seeds": 3,
+ "n_items": 150,
+ "categories": {
+  "Appliances": {
+   "mean": {
+    "mae_mean": 0.17365621522697675,
+    "mae_std": 0.0036764415849427014,
+    "budget_mean": 12.50592375152434,
+    "budget_std": 3.5439113556785875,
+    "budget_all_finite": true,
+    "n_finite": 3
+   },
+   "median": {
+    "mae_mean": 0.5910711829546096,
+    "mae_std": 0.02196651043319358,
+    "budget_mean": null,
+    "budget_std": null,
+    "budget_all_finite": false,
+    "n_finite": 0
+   },
+   "trimmed_mean": {
+    "mae_mean": 0.4172925163824382,
+    "mae_std": 0.010600923967546807,
+    "budget_mean": null,
+    "budget_std": null,
+    "budget_all_finite": false,
+    "n_finite": 0
+   },
+   "price_weighted_mean": {
+    "mae_mean": 0.18694683714407045,
+    "mae_std": 0.013572911167393753,
+    "budget_mean": 6363.295413028936,
+    "budget_std": 824.5849101963695,
+    "budget_all_finite": true,
+    "n_finite": 3
+   },
+   "mallows b=0.8": {
+    "mae_mean": 0.3641995510357762,
+    "mae_std": 0.019061542532876525,
+    "budget_mean": null,
+    "budget_std": null,
+    "budget_all_finite": false,
+    "n_finite": 0
+   },
+   "schweppe b=1": {
+    "mae_mean": 0.18905348278618442,
+    "mae_std": 0.004591358714711001,
+    "budget_mean": 53.000511710243366,
+    "budget_std": 5.762692745667169,
+    "budget_all_finite": true,
+    "n_finite": 3
+   }
+  },
+  "All_Beauty": {
+   "mean": {
+    "mae_mean": 0.18431629951721754,
+    "mae_std": 0.006856631871860947,
+    "budget_mean": 10.0,
+    "budget_std": 0.0,
+    "budget_all_finite": true,
+    "n_finite": 3
+   },
+   "median": {
+    "mae_mean": 0.6507121911785582,
+    "mae_std": 0.012484527441040527,
+    "budget_mean": null,
+    "budget_std": null,
+    "budget_all_finite": false,
+    "n_finite": 0
+   },
+   "trimmed_mean": {
+    "mae_mean": 0.43017868050637803,
+    "mae_std": 0.009351780051028488,
+    "budget_mean": null,
+    "budget_std": null,
+    "budget_all_finite": false,
+    "n_finite": 0
+   },
+   "price_weighted_mean": {
+    "mae_mean": 0.19976497697122267,
+    "mae_std": 0.002183199995913988,
+    "budget_mean": 960.6198446239887,
+    "budget_std": 26.39839459938149,
+    "budget_all_finite": true,
+    "n_finite": 3
+   },
+   "mallows b=0.8": {
+    "mae_mean": 0.4201233902839064,
+    "mae_std": 0.0075431444771069745,
+    "budget_mean": 9229.51016204474,
+    "budget_std": 241.49935579476647,
+    "budget_all_finite": true,
+    "n_finite": 3
+   },
+   "schweppe b=1": {
+    "mae_mean": 0.19598122288219044,
+    "mae_std": 0.0012590231268149994,
+    "budget_mean": 35.63513593862677,
+    "budget_std": 1.4575755372679517,
+    "budget_all_finite": true,
+    "n_finite": 3
+   }
+  }
+ }
+}

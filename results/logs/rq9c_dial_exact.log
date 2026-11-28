@@ -1,0 +1,9 @@
+  mean (no pricing)    $1.74
+  Schweppe b=5         $7.69
+  Schweppe b=2         $16.68
+  Schweppe b=1         $27.96
+  Schweppe b=0.5       $40.68
+  capped k=$1          $51.34
+  capped k=$2          $58.84
+  price-weighted       $240.99
+  wrote results/rq9c_results.json

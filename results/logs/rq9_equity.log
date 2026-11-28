@@ -1,0 +1,46 @@
+RQ9 -- the incidence of provenance pricing
+  322,167 platform-recommended reviews
+
+  1. Voice share: reviews held vs aggregation weight held
+     class             price   % reviews   % weight   attenuation  mean rating
+     singleton      $   0.02      25.58%      0.16%        0.006x        4.104
+     fresh_multi    $   0.10      15.32%      0.48%        0.031x        4.119
+     established    $   1.00      45.59%     14.35%        0.315x        4.005
+     cultivated     $  20.00      13.50%     85.00%        6.296x        3.901
+     attenuation < 1 means the class carries less say than its numbers
+
+  2. Incidence across 881 businesses (>= 30 reviews)
+     displayed-rating shift: mean -0.1448, median -0.1119
+       p1   -0.8098
+       p5   -0.5216
+       p25  -0.2365
+       p50  -0.1119
+       p75  -0.0271
+       p95  +0.1337
+       p99  +0.2737
+     businesses moved DOWN by >0.25 stars: 22.9%
+     businesses moved UP: 19.8%
+     -> the cost is not a uniform offset; it is concentrated
+
+  3. Who bears it: Spearman(cheap-reviewer share, shift) = -0.241 (p = 3.9e-13)
+     quartile by cheap-reviewer share       shift   cheap %   reviews
+     Q1 (lowest)                        -0.0816     31.0%       341
+     Q2 (   mid)                        -0.1206     38.8%       318
+     Q3 (   mid)                        -0.1310     45.9%       178
+     Q4 (highest)                        -0.2454     60.0%        92
+     -> businesses reviewed mostly by new accounts lose the most,
+        which is the equity cost stated precisely
+
+  4. The knob: clipping parameter b on the same businesses
+     aggregator              mean shift   p95 shift   $ for +0.3*
+     mean (no pricing)          +0.0000     +0.0000         $2.11
+     schweppe b=10              +0.0085     -0.0893         $4.81
+     schweppe b=5               -0.0190     -0.1332         $7.79
+     schweppe b=2               -0.0233     -0.1661        $17.76
+     schweppe b=1               +0.0373     -0.1135        $27.89
+     schweppe b=0.5             +0.0259     -0.1670        $43.23
+     price_weighted_mean        -0.1592     -0.5563       $255.24
+     -> b trades equity cost against manipulation cost continuously;
+        a platform picks a point rather than accepting one
+
+  wrote results/rq9_results.json

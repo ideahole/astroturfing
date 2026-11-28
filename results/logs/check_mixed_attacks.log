@@ -1,0 +1,28 @@
+Mixed vs single-class attacks
+  25 corpora, budgets [1.0, 10.0, 100.0], 4 price classes, exhaustive over a 9-point simplex
+
+  aggregator               budget  best single  best mixed  mixed gain
+  ---------------------- -------- ------------ ----------- -----------
+  mean                   $      1      0.23859     0.23859   +0.000000
+  mean                   $     10      0.69741     0.69741   +0.000000
+  mean                   $    100      0.82011     0.82011   +0.000000
+  median                 $      1      0.00000     0.00000   +0.000000
+  median                 $     10      0.50000     0.50000   +0.000000
+  median                 $    100      0.50000     0.50000   +0.000000
+  trimmed_mean           $      1      0.26346     0.26346   +0.000000
+  trimmed_mean           $     10      0.58974     0.58974   +0.000000
+  trimmed_mean           $    100      0.58974     0.58974   +0.000000
+  price_weighted_mean    $      1      0.00372     0.00372   +0.000000
+  price_weighted_mean    $     10      0.03578     0.03578   +0.000000
+  price_weighted_mean    $    100      0.25243     0.25243   +0.000000
+  mallows b=0.8          $      1      0.00379     0.00379   +0.000000
+  mallows b=0.8          $     10      0.03615     0.03615   +0.000000
+  mallows b=0.8          $    100      0.27558     0.27558   +0.000000
+  schweppe b=1           $      1      0.02450     0.02450   +0.000000
+  schweppe b=1           $     10      0.20367     0.20367   +0.000000
+  schweppe b=1           $    100      0.80067     0.80067   +0.000000
+
+  largest advantage mixing ever gained, over all 450 cases: +0.000000 stars
+  => mixing never helps. The single-class attack model is not a
+     restriction on the adversary here, so the reported costs do
+     not overstate security.

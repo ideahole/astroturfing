@@ -1,0 +1,16 @@
+unrestricted attack space (any review enters the mean): 25,848 items
+  price certificate = $0.10 x count; Spearman = +1.0000 (identical order)
+
+verified-purchase aggregate: 24,869 items (>= 3 verified reviews and a listed price)
+  Spearman(count, price) = +0.8512;  corr(log n, log price) = -0.031
+  top-50    overlap   1.6% +/- 2.0   median attack cost of count-selected set / true cheapest set = 6.4x
+  top-100   overlap   3.2% +/- 1.8   median attack cost of count-selected set / true cheapest set = 5.5x
+  top-500   overlap  15.3% +/- 1.0   median attack cost of count-selected set / true cheapest set = 3.1x
+  top-1000  overlap  29.0% +/- 1.1   median attack cost of count-selected set / true cheapest set = 2.3x
+  top-5000  overlap  67.7% +/- 0.2   median attack cost of count-selected set / true cheapest set = 1.2x
+
+  largest tie block: k=1, 3,046 items (12.2%)
+  attack cost within it (phi=1): $0.89 to $6,399.00  (7,190x)
+    cheapest: price $0.89, n_verified=4; dearest: price $6,399.00, n_verified=5
+
+  wrote results/rq5b_results.json

@@ -1,0 +1,25 @@
+{
+ "aged_breakeven": {
+  "price-weighted": 0.16187500080093745,
+  "capped": 0.0424590165168047,
+  "threshold": 0.043166667241603146,
+  "price-weighted floor": 0.035724137946963316
+ },
+ "labour_breakeven": {
+  "price-weighted": 2.796563869342208,
+  "capped": 0.8527007233351469,
+  "threshold": 0.8260431606322527,
+  "price-weighted floor": 0.08175438269972801
+ },
+ "farmed_002": {
+  "price-weighted": 0.12355212355212356,
+  "capped": 0.47104247104247104,
+  "threshold": 0.46332046332046334,
+  "price-weighted floor": 0.5598455598455598
+ },
+ "check_as_priced": {
+  "price-weighted": 117.15830115830116,
+  "capped": 23.482625482625483,
+  "threshold": 23.166023166023166
+ }
+}

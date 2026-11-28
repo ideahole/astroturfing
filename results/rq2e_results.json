@@ -1,0 +1,479 @@
+{
+ "n_seeds": 3,
+ "n_items": 150,
+ "budgets": [
+  1.0,
+  3.0,
+  10.0,
+  30.0,
+  100.0,
+  300.0,
+  1000.0,
+  3000.0,
+  10000.0
+ ],
+ "scenarios": {
+  "gross+commission": {
+   "phi": 1.0,
+   "commission": 6.24
+  },
+  "gross": {
+   "phi": 1.0,
+   "commission": 0.0
+  },
+  "seller-net floor": {
+   "phi": 0.08,
+   "commission": 0.0
+  }
+ },
+ "categories": {
+  "Appliances": {
+   "gross+commission": {
+    "mean": {
+     "mae_mean": 0.17365621522697675,
+     "mae_std": 0.0036764415849427014,
+     "budget_mean": 10.341235908251123,
+     "budget_std": 1.7797490538038243,
+     "per_seed": [
+      12.807135479518127,
+      9.545052101251848,
+      8.671520143983393
+     ],
+     "n_finite": 3
+    },
+    "median": {
+     "mae_mean": 0.5910711829546096,
+     "mae_std": 0.02196651043319358,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "trimmed_mean": {
+     "mae_mean": 0.4172925163824382,
+     "mae_std": 0.010600923967546807,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "price_weighted_mean": {
+     "mae_mean": 0.18694683714407045,
+     "mae_std": 0.013572911167393753,
+     "budget_mean": 4426.428487263135,
+     "budget_std": 1464.16649028148,
+     "per_seed": [
+      6414.706830625351,
+      3933.025961816732,
+      2931.552669347321
+     ],
+     "n_finite": 3
+    },
+    "mallows b=0.8": {
+     "mae_mean": 0.3641995510357762,
+     "mae_std": 0.019061542532876525,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "schweppe b=1": {
+     "mae_mean": 0.18905348278618442,
+     "mae_std": 0.004591358714711001,
+     "budget_mean": 32.81179217596192,
+     "budget_std": 4.653020512998116,
+     "per_seed": [
+      39.38980357850531,
+      29.370391157902702,
+      29.67518179147776
+     ],
+     "n_finite": 3
+    }
+   },
+   "gross": {
+    "mean": {
+     "mae_mean": 0.17365621522697675,
+     "mae_std": 0.0036764415849427014,
+     "budget_mean": 10.341235908251123,
+     "budget_std": 1.7797490538038243,
+     "per_seed": [
+      12.807135479518127,
+      9.545052101251848,
+      8.671520143983393
+     ],
+     "n_finite": 3
+    },
+    "median": {
+     "mae_mean": 0.5910711829546096,
+     "mae_std": 0.02196651043319358,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "trimmed_mean": {
+     "mae_mean": 0.4172925163824382,
+     "mae_std": 0.010600923967546807,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "price_weighted_mean": {
+     "mae_mean": 0.18691979186688193,
+     "mae_std": 0.013557978813529799,
+     "budget_mean": 3582.246511295358,
+     "budget_std": 1184.3468871862704,
+     "per_seed": [
+      5248.461609934995,
+      2896.8270034030356,
+      2601.450920548042
+     ],
+     "n_finite": 3
+    },
+    "mallows b=0.8": {
+     "mae_mean": 0.36416644923333275,
+     "mae_std": 0.019044018367173718,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "schweppe b=1": {
+     "mae_mean": 0.18905348278618442,
+     "mae_std": 0.004591358714711001,
+     "budget_mean": 32.81179217596192,
+     "budget_std": 4.653020512998116,
+     "per_seed": [
+      39.38980357850531,
+      29.370391157902702,
+      29.67518179147776
+     ],
+     "n_finite": 3
+    }
+   },
+   "seller-net floor": {
+    "mean": {
+     "mae_mean": 0.17365621522697675,
+     "mae_std": 0.0036764415849427014,
+     "budget_mean": 10.341235908251123,
+     "budget_std": 1.7797490538038243,
+     "per_seed": [
+      12.807135479518127,
+      9.545052101251848,
+      8.671520143983393
+     ],
+     "n_finite": 3
+    },
+    "median": {
+     "mae_mean": 0.5910711829546096,
+     "mae_std": 0.02196651043319358,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "trimmed_mean": {
+     "mae_mean": 0.4172925163824382,
+     "mae_std": 0.010600923967546807,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "price_weighted_mean": {
+     "mae_mean": 0.18567492773307626,
+     "mae_std": 0.012842276270176197,
+     "budget_mean": 286.8601790706262,
+     "budget_std": 75.28267947149412,
+     "per_seed": [
+      392.73114451727054,
+      243.6574631254698,
+      224.19192956913832
+     ],
+     "n_finite": 3
+    },
+    "mallows b=0.8": {
+     "mae_mean": 0.3630758545547104,
+     "mae_std": 0.018572239731932453,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "schweppe b=1": {
+     "mae_mean": 0.24955288097065675,
+     "mae_std": 0.013674304277891753,
+     "budget_mean": 69.77776537722598,
+     "budget_std": 9.680326446715169,
+     "per_seed": [
+      78.07411886578784,
+      75.06044062346426,
+      56.19873664242583
+     ],
+     "n_finite": 3
+    }
+   }
+  },
+  "All_Beauty": {
+   "gross+commission": {
+    "mean": {
+     "mae_mean": 0.18431629951721754,
+     "mae_std": 0.006856631871860947,
+     "budget_mean": 5.599873079837941,
+     "budget_std": 0.2297556432162895,
+     "per_seed": [
+      5.726733298896205,
+      5.277384391991157,
+      5.795501548626463
+     ],
+     "n_finite": 3
+    },
+    "median": {
+     "mae_mean": 0.6507121911785582,
+     "mae_std": 0.012484527441040527,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "trimmed_mean": {
+     "mae_mean": 0.43017868050637803,
+     "mae_std": 0.009351780051028488,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "price_weighted_mean": {
+     "mae_mean": 0.19976497697122267,
+     "mae_std": 0.002183199995913988,
+     "budget_mean": 955.0158257962757,
+     "budget_std": 30.708011181943927,
+     "per_seed": [
+      991.0026341720369,
+      915.9704586756833,
+      958.0743845411072
+     ],
+     "n_finite": 3
+    },
+    "mallows b=0.8": {
+     "mae_mean": 0.4201233902839064,
+     "mae_std": 0.0075431444771069745,
+     "budget_mean": 8517.762147370862,
+     "budget_std": 560.8580994550698,
+     "per_seed": [
+      8813.78272997026,
+      7732.475171581088,
+      9007.028540561241
+     ],
+     "n_finite": 3
+    },
+    "schweppe b=1": {
+     "mae_mean": 0.19598122288219044,
+     "mae_std": 0.0012590231268149994,
+     "budget_mean": 22.206848559811892,
+     "budget_std": 1.0719017501292682,
+     "per_seed": [
+      23.72252251524425,
+      21.471581219073386,
+      21.42644194511804
+     ],
+     "n_finite": 3
+    }
+   },
+   "gross": {
+    "mean": {
+     "mae_mean": 0.18431629951721754,
+     "mae_std": 0.006856631871860947,
+     "budget_mean": 5.599873079837941,
+     "budget_std": 0.2297556432162895,
+     "per_seed": [
+      5.726733298896205,
+      5.277384391991157,
+      5.795501548626463
+     ],
+     "n_finite": 3
+    },
+    "median": {
+     "mae_mean": 0.6507121911785582,
+     "mae_std": 0.012484527441040527,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "trimmed_mean": {
+     "mae_mean": 0.43017868050637803,
+     "mae_std": 0.009351780051028488,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "price_weighted_mean": {
+     "mae_mean": 0.19970459125156162,
+     "mae_std": 0.002189244200473037,
+     "budget_mean": 728.09849663778,
+     "budget_std": 48.57725785220523,
+     "per_seed": [
+      762.7784914235992,
+      659.4009443780242,
+      762.1160541117165
+     ],
+     "n_finite": 3
+    },
+    "mallows b=0.8": {
+     "mae_mean": 0.4200710821474353,
+     "mae_std": 0.007544814180799547,
+     "budget_mean": 6791.376768665804,
+     "budget_std": 812.6063674268844,
+     "per_seed": [
+      6861.320065525437,
+      5763.014656222779,
+      7749.795584249197
+     ],
+     "n_finite": 3
+    },
+    "schweppe b=1": {
+     "mae_mean": 0.1971116647606337,
+     "mae_std": 0.001191346004966996,
+     "budget_mean": 22.206848559811874,
+     "budget_std": 1.0719017501292796,
+     "per_seed": [
+      23.72252251524425,
+      21.471581219073386,
+      21.426441945117993
+     ],
+     "n_finite": 3
+    }
+   },
+   "seller-net floor": {
+    "mean": {
+     "mae_mean": 0.18431629951721754,
+     "mae_std": 0.006856631871860947,
+     "budget_mean": 5.599873079837941,
+     "budget_std": 0.2297556432162895,
+     "per_seed": [
+      5.726733298896205,
+      5.277384391991157,
+      5.795501548626463
+     ],
+     "n_finite": 3
+    },
+    "median": {
+     "mae_mean": 0.6507121911785582,
+     "mae_std": 0.012484527441040527,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "trimmed_mean": {
+     "mae_mean": 0.43017868050637803,
+     "mae_std": 0.009351780051028488,
+     "budget_mean": null,
+     "budget_std": null,
+     "per_seed": [
+      null,
+      null,
+      null
+     ],
+     "n_finite": 0
+    },
+    "price_weighted_mean": {
+     "mae_mean": 0.19751177873032444,
+     "mae_std": 0.0021889476002460617,
+     "budget_mean": 60.15195683166068,
+     "budget_std": 4.5743175128825895,
+     "per_seed": [
+      63.72685794755074,
+      53.69528443579634,
+      63.03372811163494
+     ],
+     "n_finite": 3
+    },
+    "mallows b=0.8": {
+     "mae_mean": 0.4181096150786092,
+     "mae_std": 0.007324431186258366,
+     "budget_mean": 522.9884479590618,
+     "budget_std": 70.96266808132972,
+     "per_seed": [
+      558.7685972286151,
+      423.8987053414798,
+      586.2980413070904
+     ],
+     "n_finite": 3
+    },
+    "schweppe b=1": {
+     "mae_mean": 0.34446822524621723,
+     "mae_std": 0.005603213117764985,
+     "budget_mean": 26.306460404776644,
+     "budget_std": 1.8185420018818803,
+     "per_seed": [
+      25.977493292808436,
+      24.26198991000611,
+      28.67989801151538
+     ],
+     "n_finite": 3
+    }
+   }
+  }
+ }
+}

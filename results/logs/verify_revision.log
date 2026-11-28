@@ -1,0 +1,17 @@
+T1  misspecification bound
+  [PASS] brute-force minimum >= bound, and within one action's price of it  (286 instances)
+
+T2  optimality of price-proportional weights
+  [PASS] no weight vector beats delta/(1-delta) * sum_k n_k p_k  
+  [PASS] price-proportional weights attain it  (1284.2750 vs 1284.2750)
+  [PASS] absent class with higher w/p makes the bound strict  (W/Gamma = 5.0 < sum n_k p_k = 10.0)
+
+P5  retrieved context
+  [PASS] original statement fails on the reviewers' counterexample  (only 1 of 3 injected documents enter the top 5)
+  [PASS] m copies scoring above tau_{k-m+1} always hold a majority  
+
+P4  single-class solver vs integer optimum
+  [PASS] single-class price exceeds the integer optimum by < c_min  
+  [PASS] equal when every price is an integer multiple of c_min  
+
+  8 / 8 checks passed

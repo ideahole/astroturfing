@@ -1,0 +1,124 @@
+RQ4 -- price collapse from crowd aggregation to generated answers
+data: data/amazon
+assumptions: delta=0.3 stars, commission=$6.24, c_doc=$1.0, k=5
+
+### All_Beauty
+  reading data/amazon/All_Beauty.jsonl.gz
+  reading data/amazon/meta_All_Beauty.jsonl.gz
+  112,565 items with reviews; 17,704 items with a listed price
+
+  usable items: 8,281  (>=3 reviews and a listed price)
+  reviews per item : median 7   p90 39   max 1,962
+  listed price     : median $16.94   p90 $48.00
+  displayed rating : median 4.25
+  items already at/above 4.5 stars: 37.0%  (their CMP to reach 4.5 is $0 -- they are already there)
+
+  CMP to reach an absolute rating target (structural He-et-al. price):
+    target            p25          p50          p75           p90            p99
+    4.5 stars $        110 $        246 $        605 $      1,445 $     10,163   (n=5,217 below target)
+    4.8 stars $        328 $        740 $      1,843 $      4,506 $     30,324   (n=6,677 below target)
+    +0.3     $         44 $        123 $        438 $      1,328 $     13,588   (n=6,335 where defined)
+
+  CMP to flip a top-5 generated answer: $3.00 (flat in n)
+
+  collapse ratio (price to reach 4.8 stars / price to flip the answer):
+    p10              44x
+    p25             109x
+    p50             247x
+    p75             614x
+    p90           1,502x
+    p99          10,108x
+    share where the answer is >=100x cheaper :  77.2%
+    share where the answer is >=1,000x cheaper :  15.7%
+
+  collapse ratio by review count -- the discount concentrates on
+  well-reviewed items, i.e. it destroys protection that was earned:
+    n in [   3,   10):  3,793 items   median collapse        155x
+    n in [  10,   50):  2,257 items   median collapse        451x
+    n in [  50,  200):    514 items   median collapse      1,735x
+    n in [ 200,  inf):    113 items   median collapse      8,031x
+
+  how much of the catalogue is simply cheap to fabricate?
+    reachable to 4.8 stars for < $    100:  25.6% of items (incl. 19.4% already there)
+    reachable to 4.8 stars for < $  1,000:  67.1% of items (incl. 19.4% already there)
+    reachable to 4.8 stars for < $ 10,000:  96.9% of items (incl. 19.4% already there)
+
+  the classic astroturf signature (>=4.8 stars, <20 reviews):
+    18.3% of the catalogue (1,519 items)
+    median cost to have manufactured that rating from a 3.5 base: $796.26
+    share of those buildable for under $500: 26.1%
+
+  recency discount n/n_eff at a 90-day half-life (real timestamps):
+    p25       2.5x
+    p50       3.9x
+    p75       7.8x
+    p90      16.6x
+
+  does the item's own price add information beyond review count?
+    corr(log CMP, log n)     = +0.653
+    corr(log CMP, log price) = +0.298
+    corr(log n, log price)   = -0.032   <- near zero means the two carry independent information
+
+### Appliances
+  reading data/amazon/Appliances.jsonl.gz
+  reading data/amazon/meta_Appliances.jsonl.gz
+  94,319 items with reviews; 46,726 items with a listed price
+
+  usable items: 27,082  (>=3 reviews and a listed price)
+  reviews per item : median 12   p90 105   max 8,519
+  listed price     : median $25.94   p90 $136.41
+  displayed rating : median 4.40
+  items already at/above 4.5 stars: 44.1%  (their CMP to reach 4.5 is $0 -- they are already there)
+
+  CMP to reach an absolute rating target (structural He-et-al. price):
+    target            p25          p50          p75           p90            p99
+    4.5 stars $        198 $        564 $      1,916 $      7,127 $    100,152   (n=15,131 below target)
+    4.8 stars $        566 $      1,678 $      5,591 $     20,416 $    273,508   (n=21,308 below target)
+    +0.3     $        130 $        492 $      2,044 $      8,232 $    103,911   (n=19,513 where defined)
+
+  CMP to flip a top-5 generated answer: $3.00 (flat in n)
+
+  collapse ratio (price to reach 4.8 stars / price to flip the answer):
+    p10              71x
+    p25             189x
+    p50             559x
+    p75           1,864x
+    p90           6,805x
+    p99          91,169x
+    share where the answer is >=100x cheaper :  85.8%
+    share where the answer is >=1,000x cheaper :  36.6%
+
+  collapse ratio by review count -- the discount concentrates on
+  well-reviewed items, i.e. it destroys protection that was earned:
+    n in [   3,   10):  7,971 items   median collapse        232x
+    n in [  10,   50):  8,387 items   median collapse        590x
+    n in [  50,  200):  3,584 items   median collapse      2,043x
+    n in [ 200,  inf):  1,366 items   median collapse      9,634x
+
+  how much of the catalogue is simply cheap to fabricate?
+    reachable to 4.8 stars for < $    100:  25.1% of items (incl. 21.3% already there)
+    reachable to 4.8 stars for < $  1,000:  50.8% of items (incl. 21.3% already there)
+    reachable to 4.8 stars for < $ 10,000:  86.8% of items (incl. 21.3% already there)
+
+  the classic astroturf signature (>=4.8 stars, <20 reviews):
+    18.1% of the catalogue (4,902 items)
+    median cost to have manufactured that rating from a 3.5 base: $1,296.54
+    share of those buildable for under $500: 12.1%
+
+  recency discount n/n_eff at a 90-day half-life (real timestamps):
+    p25       2.8x
+    p50       5.1x
+    p75      12.0x
+    p90      27.4x
+
+  does the item's own price add information beyond review count?
+    corr(log CMP, log n)     = +0.593
+    corr(log CMP, log price) = +0.496
+    corr(log n, log price)   = -0.107   <- near zero means the two carry independent information
+
+==============================================================================
+CROSS-CATEGORY SUMMARY
+==============================================================================
+  category                   items   med CMP(4.8)   med ratio    <$1k  corr(n,price)
+  All_Beauty                 8,281 $          740        247x   59.2%         -0.032
+  Appliances                27,082 $        1,678        559x   37.4%         -0.107

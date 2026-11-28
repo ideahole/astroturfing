@@ -1,0 +1,11 @@
+# Versions used for the measurements in the paper.
+numpy==1.26.4
+scipy==1.17.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+
+# Only rq7_graph_detector.py needs these; every other script runs without them.
+# Install the build matching your platform and accelerator, e.g. from
+# https://pytorch.org and https://pytorch-geometric.readthedocs.io
+# torch
+# torch_geometric

@@ -1,0 +1,929 @@
+{
+ "n_items": 150,
+ "rows": {
+  "as anchored": {
+   "gated": false,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 309.85,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 64.22,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 47.1,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 61.0,
+    "unreachable": 0.0
+   }
+  },
+  "cultivated rents at $5": {
+   "gated": false,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.1,
+    1.0,
+    5.0
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 80.0,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 64.22,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 47.1,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 61.0,
+    "unreachable": 0.0
+   }
+  },
+  "cultivated rents at $1": {
+   "gated": false,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.1,
+    1.0,
+    1.0
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 16.0,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 64.22,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 38.93,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 61.0,
+    "unreachable": 0.0
+   }
+  },
+  "established at $0.10": {
+   "gated": false,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.1,
+    0.1,
+    20.0
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 31.050000000000004,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 6.45,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 6.300000000000001,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 6.1000000000000005,
+    "unreachable": 0.0
+   }
+  },
+  "all aged accounts $0.10": {
+   "gated": false,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 1.6,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 6.45,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 4.6000000000000005,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 6.1000000000000005,
+    "unreachable": 0.0
+   }
+  },
+  "every account $0.02": {
+   "gated": false,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 0.32,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 1.29,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 0.92,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 1.22,
+    "unreachable": 0.0
+   }
+  },
+  "validated floor": {
+   "gated": false,
+   "sheet": [
+    0.02,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "true": [
+    0.02,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 9.16,
+    "unreachable": 0.0
+   },
+   "capped": {
+    "price": 9.16,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 10.41,
+    "unreachable": 0.24
+   },
+   "threshold": {
+    "price": 6.1000000000000005,
+    "unreachable": 0.0
+   }
+  },
+  "filler route, free text": {
+   "gated": false,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.02,
+    0.02,
+    20.0
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 6.21,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 1.29,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 1.26,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 1.22,
+    "unreachable": 0.0
+   }
+  },
+  "labour $0.01, filler route": {
+   "gated": false,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.03,
+    0.04,
+    0.07,
+    20.01
+   ],
+   "mean": {
+    "price": 3.885,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 21.735000000000003,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 4.515000000000001,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 4.41,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 4.2700000000000005,
+    "unreachable": 0.0
+   }
+  },
+  "labour $0.10, filler route": {
+   "gated": false,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.12000000000000001,
+    0.2,
+    0.52,
+    20.1
+   ],
+   "mean": {
+    "price": 15.540000000000001,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 161.46,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 33.540000000000006,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 32.06,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 31.720000000000002,
+    "unreachable": 0.0
+   }
+  },
+  "labour $1.00": {
+   "gated": false,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    1.02,
+    1.1,
+    2.0,
+    21.0
+   ],
+   "mean": {
+    "price": 132.09,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 336.0,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 129.0,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 126.0,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 122.0,
+    "unreachable": 0.0
+   }
+  },
+  "validated floor, filler route": {
+   "gated": false,
+   "sheet": [
+    0.02,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "true": [
+    0.02,
+    0.02,
+    0.02,
+    0.1
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 1.84,
+    "unreachable": 0.0
+   },
+   "capped": {
+    "price": 1.84,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 2.38,
+    "unreachable": 0.24
+   },
+   "threshold": {
+    "price": 1.22,
+    "unreachable": 0.0
+   }
+  },
+  "gated: as anchored": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 305.24,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 62.300000000000004,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 44.4,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 60.0,
+    "unreachable": 0.0
+   }
+  },
+  "gated: fresh via filler": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.02,
+    1.0,
+    20.0
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 61.06,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 12.47,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 8.88,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 60.0,
+    "unreachable": 0.0
+   }
+  },
+  "gated: fresh via filler, established $0.10": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.02,
+    0.1,
+    20.0
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 30.55,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 6.25,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 5.550000000000001,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 6.0,
+    "unreachable": 0.0
+   }
+  },
+  "gated: validated floor, fresh via filler": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "true": [
+    0.02,
+    0.02,
+    0.1,
+    0.1
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 1.84,
+    "unreachable": 0.0
+   },
+   "capped": {
+    "price": 1.84,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 2.38,
+    "unreachable": 0.24
+   },
+   "threshold": {
+    "price": 6.0,
+    "unreachable": 0.0
+   }
+  },
+  "gated: fresh via filler, cultivated $1": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.02,
+    1.0,
+    1.0
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 16.0,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 12.47,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 8.88,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 60.0,
+    "unreachable": 0.0
+   }
+  },
+  "gated: fresh via filler, all aged $0.10": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.02,
+    0.1,
+    0.1
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 1.6,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 6.25,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 4.25,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 6.0,
+    "unreachable": 0.0
+   }
+  },
+  "aware: as priced": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.02,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.02,
+    1.0,
+    20.0
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 303.44,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 60.82,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 42.64,
+    "unreachable": 0.013333333333333334
+   },
+   "threshold": {
+    "price": 60.0,
+    "unreachable": 0.0
+   }
+  },
+  "aware: cultivated $5": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.02,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.02,
+    1.0,
+    5.0
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 80.0,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 60.82,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 42.64,
+    "unreachable": 0.013333333333333334
+   },
+   "threshold": {
+    "price": 60.0,
+    "unreachable": 0.0
+   }
+  },
+  "aware: cultivated $1": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.02,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.02,
+    1.0,
+    1.0
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 16.0,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 60.82,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 35.83,
+    "unreachable": 0.013333333333333334
+   },
+   "threshold": {
+    "price": 60.0,
+    "unreachable": 0.0
+   }
+  },
+  "aware: established $0.10": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.02,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.02,
+    0.1,
+    20.0
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 30.400000000000002,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 6.1,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 5.9,
+    "unreachable": 0.013333333333333334
+   },
+   "threshold": {
+    "price": 6.0,
+    "unreachable": 0.0
+   }
+  },
+  "aware: all aged $0.10": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.02,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.02,
+    0.02,
+    0.1,
+    0.1
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 1.6,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 6.1,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 4.35,
+    "unreachable": 0.013333333333333334
+   },
+   "threshold": {
+    "price": 6.0,
+    "unreachable": 0.0
+   }
+  },
+  "aware: labour $0.10": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.02,
+    1.0,
+    20.0
+   ],
+   "true": [
+    0.12,
+    0.12,
+    1.1,
+    20.1
+   ],
+   "mean": {
+    "price": 15.54,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 321.6,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 67.1,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 64.9,
+    "unreachable": 0.013333333333333334
+   },
+   "threshold": {
+    "price": 66.0,
+    "unreachable": 0.0
+   }
+  },
+  "aware: labour $1.00": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.02,
+    1.0,
+    20.0
+   ],
+   "true": [
+    1.02,
+    1.02,
+    2.0,
+    21.0
+   ],
+   "mean": {
+    "price": 132.09,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 336.0,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 122.0,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 118.0,
+    "unreachable": 0.013333333333333334
+   },
+   "threshold": {
+    "price": 120.0,
+    "unreachable": 0.0
+   }
+  },
+  "aware floor: as priced": {
+   "gated": true,
+   "sheet": [
+    0.02,
+    0.02,
+    0.1,
+    0.1
+   ],
+   "true": [
+    0.02,
+    0.02,
+    0.1,
+    0.1
+   ],
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 7.21,
+    "unreachable": 0.0
+   },
+   "capped": {
+    "price": 7.21,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 8.08,
+    "unreachable": 0.21333333333333335
+   },
+   "threshold": {
+    "price": 6.0,
+    "unreachable": 0.0
+   }
+  }
+ },
+ "class_shares_in_draw": {
+  "False": [
+   0.24997018282189773,
+   0.15334548738307408,
+   0.46015573086163125,
+   0.13652859893339694
+  ],
+  "True": [
+   0.24997018282189773,
+   0.19556661157588046,
+   0.41793460666882487,
+   0.13652859893339694
+  ]
+ }
+}

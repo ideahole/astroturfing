@@ -1,0 +1,10 @@
+[All_Beauty gross] draw 0 done
+[All_Beauty gross] draw 1 done
+[All_Beauty gross] draw 2 done
+  mean                              $4.75 unreachable 8.9%
+  median                  unreachable/cap unreachable 81.3%
+  trimmed_mean            unreachable/cap unreachable 51.8%
+  price_weighted_mean             $662.98 unreachable 10.9%
+  mallows b=0.8                 $4,476.70 unreachable 36.7%
+  schweppe b=1                     $21.10 unreachable 11.6%
+  verified-only mean              $671.48 unreachable 10.9%

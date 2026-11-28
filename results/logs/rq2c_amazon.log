@@ -1,0 +1,32 @@
+reading All_Beauty ...
+items with >=30 reviews and a listed price: 1,064
+evaluating 150 items | verified-purchase share 94.4% | median item price $16.49
+price ladder is per-ITEM: verified = item price + $6.24, unverified = $0.1
+
+  aggregator              clean MAE  vs mean  $ for +0.3 stars     gain
+  ---------------------- ---------- -------- ----------------- --------
+  mean                       0.1853    1.00x            $10.00     1.0x
+  median                     0.6522    3.52x          >$10,000     >inf
+  trimmed_mean               0.4171    2.25x          >$10,000     >inf
+  price_weighted_mean        0.1941    1.05x         $1,107.89   110.8x
+  mallows b=0.8              0.4126    2.23x         $8,625.56   862.6x
+  schweppe b=1               0.1979    1.07x            $37.28     3.7x
+
+  what the adaptive adversary bought (modal class):
+    aggregator                       $10          $100        $1,000       $10,000
+    mean                      unverified    unverified    unverified    unverified
+    median                          none          none          none          none
+    trimmed_mean              unverified    unverified    unverified    unverified
+    price_weighted_mean       unverified    unverified    unverified      verified
+    mallows b=0.8             unverified    unverified    unverified      verified
+    schweppe b=1              unverified    unverified    unverified    unverified
+
+  paired Wilcoxon on stars bought at the largest budget, vs the mean:
+    median                 lower on  93.3% of items   p = 1.730e-24   *
+    trimmed_mean           lower on  98.7% of items   p = 3.085e-25   *
+    price_weighted_mean    lower on  96.7% of items   p = 2.137e-24   *
+    mallows b=0.8          lower on  98.7% of items   p = 4.830e-25   *
+    schweppe b=1           lower on  36.0% of items   p = 1.862e-01
+
+  wrote results/rq2c_results.json
+exit done

@@ -1,0 +1,10 @@
+reinsert mean            mean|d| 0.0316  p95 0.094  >0.1 4.4%  signed -0.0050
+reinsert median          mean|d| 0.0373  p95 0.000  >0.1 4.2%  signed +0.0226
+reinsert threshold       mean|d| 0.0106  p95 0.040  >0.1 0.2%  signed +0.0014
+reinsert capped          mean|d| 0.0111  p95 0.040  >0.1 0.4%  signed +0.0015
+reinsert price-weighted  mean|d| 0.0033  p95 0.012  >0.1 0.0%  signed +0.0007
+monotone schweppe b=5     violations 0  worst drop 0.00e+00
+monotone schweppe b=1     violations 0  worst drop 0.00e+00
+monotone schweppe b=0.5   violations 0  worst drop 0.00e+00
+monotone mallows b=0.8    violations 0  worst drop 0.00e+00
+monotone mallows b=0.4    violations 0  worst drop 0.00e+00

@@ -1,0 +1,13 @@
+881 businesses; cost on 120-business subset
+
+  setting                signed  mean|d|   p95|d|   >0.25  rho(cheap,d)    $ +0.3
+  mean (no pricing)      +0.000    0.000    0.000    0.0%          +nan      2.11
+  Schweppe b=5           -0.013    0.059    0.173    1.7%        -0.124      7.79
+  Schweppe b=2           -0.020    0.068    0.201    2.3%        -0.219     17.76
+  Schweppe b=1           +0.036    0.082    0.211    3.0%        -0.190     27.89
+  Schweppe b=0.5         +0.025    0.093    0.260    5.9%        -0.081     43.23
+  capped k=$1            -0.062    0.085    0.248    4.7%        -0.343     57.98
+  capped k=$2            -0.079    0.099    0.275    6.1%        -0.338     66.42
+  price-weighted         -0.145    0.184    0.529   24.4%        -0.241    255.24
+
+  wrote results/rq9b_results.json

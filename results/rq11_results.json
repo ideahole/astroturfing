@@ -1,0 +1,68 @@
+{
+ "n_businesses": 818,
+ "n_filtered_reinserted": 36364,
+ "reinsert": {
+  "mean": {
+   "mean_abs": 0.03158144540134637,
+   "p95_abs": 0.09368902045261025,
+   "share_gt_010": 0.044009779951100246,
+   "mean_signed": -0.004968372484941739
+  },
+  "median": {
+   "mean_abs": 0.03728606356968215,
+   "p95_abs": 0.0,
+   "share_gt_010": 0.04156479217603912,
+   "mean_signed": 0.022616136919315404
+  },
+  "threshold": {
+   "mean_abs": 0.010615196510367608,
+   "p95_abs": 0.04008911256810416,
+   "share_gt_010": 0.0024449877750611247,
+   "mean_signed": 0.0013901065268959495
+  },
+  "capped": {
+   "mean_abs": 0.01107852490753863,
+   "p95_abs": 0.03989524937399001,
+   "share_gt_010": 0.003667481662591687,
+   "mean_signed": 0.0014928882379805074
+  },
+  "price-weighted": {
+   "mean_abs": 0.003250537385940756,
+   "p95_abs": 0.012070110274850067,
+   "share_gt_010": 0.0,
+   "mean_signed": 0.0007357823314889603
+  }
+ },
+ "monotonicity": {
+  "schweppe b=5": {
+   "corpora": 150,
+   "grid_points": 107,
+   "violations": 0,
+   "worst_drop": 0.0
+  },
+  "schweppe b=1": {
+   "corpora": 150,
+   "grid_points": 107,
+   "violations": 0,
+   "worst_drop": 0.0
+  },
+  "schweppe b=0.5": {
+   "corpora": 150,
+   "grid_points": 107,
+   "violations": 0,
+   "worst_drop": 0.0
+  },
+  "mallows b=0.8": {
+   "corpora": 150,
+   "grid_points": 107,
+   "violations": 0,
+   "worst_drop": 0.0
+  },
+  "mallows b=0.4": {
+   "corpora": 150,
+   "grid_points": 107,
+   "violations": 0,
+   "worst_drop": 0.0
+  }
+ }
+}

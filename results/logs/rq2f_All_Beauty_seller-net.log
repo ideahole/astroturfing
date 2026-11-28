@@ -1,0 +1,10 @@
+[All_Beauty seller-net] draw 0 done
+[All_Beauty seller-net] draw 1 done
+[All_Beauty seller-net] draw 2 done
+  mean                              $4.75 unreachable 8.9%
+  median                  unreachable/cap unreachable 81.3%
+  trimmed_mean            unreachable/cap unreachable 51.8%
+  price_weighted_mean              $53.13 unreachable 10.7%
+  mallows b=0.8                   $361.98 unreachable 36.7%
+  schweppe b=1                     $23.97 unreachable 29.6%
+  verified-only mean               $53.72 unreachable 10.9%

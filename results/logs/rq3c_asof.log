@@ -1,0 +1,98 @@
+RQ3 -- detector ledger on raw YelpNYC
+  reviews=359,052  spam=36,885 (10.27%)
+
+  price ladder (structural, anchored to Thomas et al. USENIX Sec 2013):
+    singleton      $  0.02   160,225 reviews (44.62%)   spam rate 17.55%
+    fresh_multi    $  0.10    65,567 reviews (18.26%)   spam rate  8.80%
+    established    $  1.00   117,964 reviews (32.85%)   spam rate  2.52%
+    cultivated     $ 20.00    15,296 reviews ( 4.26%)   spam rate  0.14%
+
+  train (<2012): 119,401   test (>=2012): 239,651
+
+  detector                     AUC   alpha       CEP  CEP/c_min  1/(1-a)   verdict  price x
+  ------------------------ ------- ------- --------- ---------- -------- --------- --------
+  LogisticRegression        0.7157  0.4429 $   0.141       7.04    1.795     HELPS    3.92x
+  DecisionTree(d=6)         0.7129  0.4284 $   0.121       6.07    1.750     HELPS    3.47x
+  RandomForest              0.7158  0.4200 $   0.171       8.54    1.724     HELPS    4.95x
+  GradientBoosting          0.7222  0.4482 $   0.154       7.72    1.812     HELPS    4.26x
+  MLP(64,32)                0.7149  0.4521 $   0.158       7.89    1.825     HELPS    4.32x
+  Heur: singleton           0.6661  0.4116 $   0.100       5.00    1.700     HELPS    2.94x
+  Heur: rating deviation    0.5505  0.4943 $   0.046       2.31    1.977     HELPS    1.17x
+  Heur: extreme rating      0.5687  0.4372 $   0.051       2.53    1.777     HELPS    1.42x
+  Heur: young account       0.7008  0.4657 $   0.184       9.19    1.872     HELPS    4.91x
+
+==============================================================================
+  TWO LEADERBOARDS
+==============================================================================
+  rank  by AUC                     by deployed price multiplier  
+  1     GradientBoosting    0.7222  RandomForest             4.95x
+  2     RandomForest        0.7158  Heur: young account      4.91x
+  3     LogisticRegression  0.7157  MLP(64,32)               4.32x
+  4     MLP(64,32)          0.7149  GradientBoosting         4.26x
+  5     DecisionTree(d=6)   0.7129  LogisticRegression       3.92x
+  6     Heur: young account 0.7008  DecisionTree(d=6)        3.47x
+  7     Heur: singleton     0.6661  Heur: singleton          2.94x
+  8     Heur: extreme rating0.5687  Heur: extreme rating     1.42x
+  9     Heur: rating deviation0.5505  Heur: rating deviation   1.17x
+
+  Spearman(AUC, price multiplier) = +0.733 (p = 0.025)
+  Spearman(AUC, CEP)              = +0.667 (p = 0.050)
+
+  0 of 9 detectors FAIL the worth-condition, i.e. deploying them
+  leaves the platform strictly less secure than no detector at all.
+
+  The highest-AUC detector is GradientBoosting (AUC 0.7222); its deployed
+  price multiplier is 4.26x and its verdict is HELPS.
+
+  per-class survival rates s_k (fraction of class-k spam that slips through):
+    detector                    singleton  fresh_multi  established   cultivated
+    LogisticRegression              0.000        0.710        1.000        0.000
+    DecisionTree(d=6)               0.001        0.824        0.996        0.000
+    RandomForest                    0.091        0.585        0.968        0.000
+    GradientBoosting                0.008        0.647        0.966        0.000
+    MLP(64,32)                      0.031        0.634        0.875        0.000
+    Heur: singleton                 0.000        1.000        1.000        0.000
+    Heur: rating deviation          0.433        0.504        0.500        0.000
+    Heur: extreme rating            0.395        0.522        0.497        0.000
+    Heur: young account             0.000        0.544        0.957        0.000
+
+  CEP is min_k c_k/s_k, so it is set by whichever class is cheapest
+  RELATIVE to how often it slips through -- a detector can be excellent
+  on average and still leave one cheap class wide open.
+
+==============================================================================
+  OPERATING-POINT SWEEP -- where does detection stop paying for itself?
+==============================================================================
+  Each detector re-thresholded to hit a target false-positive rate on
+  honest evidence.  Verdict and price multiplier recomputed at each.
+
+  detector                  target a=0.001  target a=0.005   target a=0.01   target a=0.05    target a=0.1    target a=0.2
+  ------------------------ --------------- --------------- --------------- --------------- --------------- ---------------
+  cell = price multiplier, +/! = worth-condition, @ = ACHIEVED alpha
+
+  LogisticRegression          1.01x+@0.001    1.02x+@0.005    1.04x+@0.010    1.17x+@0.050    1.32x+@0.100    1.72x+@0.200
+  DecisionTree(d=6)           1.00x+@0.001    1.03x+@0.007    1.05x+@0.014    1.17x+@0.050    1.66x+@0.193    1.69x+@0.203
+  RandomForest                1.00x+@0.001    1.02x+@0.005    1.04x+@0.010    1.17x+@0.050    1.30x+@0.100    1.69x+@0.200
+  GradientBoosting            1.00x+@0.001    1.02x+@0.005    1.04x+@0.010    1.17x+@0.050    1.32x+@0.100    1.75x+@0.200
+  MLP(64,32)                  1.00x+@0.001    1.02x+@0.005    1.04x+@0.010    1.16x+@0.050    1.29x+@0.100    1.63x+@0.200
+  Heur: singleton             2.94x+@0.412    2.94x+@0.412    2.94x+@0.412    2.94x+@0.412    2.94x+@0.412    2.94x+@0.412
+  Heur: rating deviation      1.00x+@0.001    1.01x+@0.005    1.02x+@0.010    1.08x+@0.050    1.09x+@0.100    1.12x+@0.200
+  Heur: extreme rating        1.42x+@0.437    1.42x+@0.437    1.42x+@0.437    1.42x+@0.437    1.42x+@0.437    1.42x+@0.437
+  Heur: young account         4.91x+@0.466    4.91x+@0.466    4.91x+@0.466    4.91x+@0.466    4.91x+@0.466    4.91x+@0.466
+
+  '+' = passes the worth-condition, '!' = deploying it makes the
+  platform strictly LESS secure than running no detector at all.
+
+  No detector fails at any swept operating point on this dataset.
+
+  MATCHED-ALPHA CORRELATION at alpha=0.01: n=6 detectors, Spearman(AUC, multiplier) = +0.029 (p = 0.957)
+    multipliers: LogisticRegression=1.042, DecisionTree(d=6)=1.051, RandomForest=1.041, GradientBoosting=1.036, MLP(64,32)=1.036, Heur: rating deviation=1.020
+
+  MATCHED-ALPHA CORRELATION at alpha=0.05: n=6 detectors, Spearman(AUC, multiplier) = +0.771 (p = 0.072)
+    multipliers: LogisticRegression=1.174, DecisionTree(d=6)=1.167, RandomForest=1.169, GradientBoosting=1.169, MLP(64,32)=1.156, Heur: rating deviation=1.083
+  wrote results/rq3_results.json
+
+  Sanity note on the price ladder: the 'cultivated' class carries a
+  0.17% spam rate, so its survival estimate rests on very few positives;
+  classes with <30 test positives are recorded as s=0 and therefore
+  excluded from the CEP minimum.  CEP here is set by 'fresh_multi'.

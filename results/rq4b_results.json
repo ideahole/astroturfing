@@ -1,0 +1,10 @@
+{
+ "category": "Appliances",
+ "k": 5,
+ "corpus_docs": 60000,
+ "products_in_corpus": 17436,
+ "targets": 120,
+ "share_adv_outranks_kth": 1.0,
+ "docs_for_majority": 3,
+ "share_all_topk_reachable": 0.9916666666666667
+}

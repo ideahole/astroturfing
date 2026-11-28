@@ -1,0 +1,125 @@
+{
+ "category": "All_Beauty",
+ "scenario": "gross",
+ "phi": 1.0,
+ "commission": 0.0,
+ "max_reviews_per_class": 40000,
+ "results": {
+  "mean": {
+   "per_draw_median": [
+    5.050000000000001,
+    4.35,
+    4.8500000000000005
+   ],
+   "unreachable": [
+    0.08,
+    0.1,
+    0.08666666666666667
+   ],
+   "mae": [],
+   "price_mean": 4.75,
+   "price_std": 0.29439202887759536,
+   "unreachable_share": 0.08888888888888889
+  },
+  "median": {
+   "per_draw_median": [
+    null,
+    null,
+    null
+   ],
+   "unreachable": [
+    0.8466666666666667,
+    0.7733333333333333,
+    0.82
+   ],
+   "mae": [],
+   "price_mean": null,
+   "price_std": null,
+   "unreachable_share": 0.8133333333333334
+  },
+  "trimmed_mean": {
+   "per_draw_median": [
+    null,
+    null,
+    null
+   ],
+   "unreachable": [
+    0.5133333333333333,
+    0.5133333333333333,
+    0.5266666666666666
+   ],
+   "mae": [],
+   "price_mean": null,
+   "price_std": null,
+   "unreachable_share": 0.5177777777777778
+  },
+  "price_weighted_mean": {
+   "per_draw_median": [
+    689.5,
+    591.8,
+    707.6500000000001
+   ],
+   "unreachable": [
+    0.09333333333333334,
+    0.12,
+    0.11333333333333333
+   ],
+   "mae": [],
+   "price_mean": 662.9833333333333,
+   "price_std": 50.87668643123515,
+   "unreachable_share": 0.10888888888888888
+  },
+  "mallows b=0.8": {
+   "per_draw_median": [
+    4773.665,
+    4190.99,
+    4465.4349999999995
+   ],
+   "unreachable": [
+    0.37333333333333335,
+    0.3466666666666667,
+    0.38
+   ],
+   "mae": [],
+   "price_mean": 4476.696666666666,
+   "price_std": 238.00932440884662,
+   "unreachable_share": 0.3666666666666667
+  },
+  "schweppe b=1": {
+   "per_draw_median": [
+    23.1,
+    18.900000000000002,
+    21.3
+   ],
+   "unreachable": [
+    0.1,
+    0.12666666666666668,
+    0.12
+   ],
+   "mae": [],
+   "price_mean": 21.099999999999998,
+   "price_std": 1.720465053408525,
+   "unreachable_share": 0.11555555555555556
+  },
+  "verified-only mean": {
+   "per_draw_median": [
+    697.325,
+    599.2650000000001,
+    717.855
+   ],
+   "unreachable": [
+    0.09333333333333334,
+    0.12,
+    0.11333333333333333
+   ],
+   "mae": [
+    0.19823466867116254,
+    0.20258587379996998,
+    0.20122910887941922
+   ],
+   "price_mean": 671.4816666666667,
+   "price_std": 51.748142854491746,
+   "unreachable_share": 0.10888888888888888
+  }
+ }
+}

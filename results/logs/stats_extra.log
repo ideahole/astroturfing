@@ -1,0 +1,10 @@
+bestf1_auc_vs_multiplier (0.6666666666666667, np.float64(0.05888999118165785))
+bestf1_auc_vs_cep (0.6833333333333333, np.float64(0.05031966490299824))
+bestf1_floor_multiplier {'LogisticRegression': 3.2764761641977014, 'DecisionTree(d=6)': 3.469203872477225, 'RandomForest': 3.6096933538638636, 'GradientBoosting': 3.3701657020080966, 'MLP(64,32)': 3.8529977347122735, 'Heur: singleton': 3.5733079380454327, 'Heur: rating deviation': 1.230867072767435, 'Heur: extreme rating': 1.490034605564025, 'Heur: young account': 3.3975696579747465}
+bestf1_floor_multiplier_point_in_time {'LogisticRegression': 2.7865398608671357, 'DecisionTree(d=6)': 2.8698460645637938, 'RandomForest': 2.9967192245799734, 'GradientBoosting': 2.8561484008906888, 'MLP(64,32)': 3.129118916546181, 'Heur: singleton': 2.9418640389684168, 'Heur: rating deviation': 1.1671296669008697, 'Heur: extreme rating': 1.4241413910466911, 'Heur: young account': 2.790799940141066}
+bestf1_anchored_multiplier_point_in_time {'LogisticRegression': 3.9207712737066793, 'DecisionTree(d=6)': 3.467833543499838, 'RandomForest': 4.9533724500774925, 'GradientBoosting': 4.261643095848332, 'MLP(64,32)': 4.32319882511214, 'Heur: singleton': 2.9418640389684168, 'Heur: rating deviation': 1.1671296669008697, 'Heur: extreme rating': 1.4241413910466911, 'Heur: young account': 4.910289996745026}
+alpha001_auc_vs_multiplier_n5 (0.7, np.float64(0.23333333333333334))
+alpha005_auc_vs_multiplier_n5 (0.8999999999999998, np.float64(0.08333333333333333))
+bootstrap95_first_draw {'mean': [1.85, 2.51], 'capped_price cap=1': [44.88, 70.22], 'price_weighted_mean': [241.66, 346.57000000000005], 'threshold (established+)': [43.5, 68.0]}
+median_cheaper_than_mean_on_reachable 0.5929203539823009
+median_unreachable_share_first_draw 0.24666666666666667

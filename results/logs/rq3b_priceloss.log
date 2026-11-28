@@ -1,0 +1,60 @@
+RQ3b -- PriceLoss transplant on raw YelpNYC
+  train=119,401  test=239,651  spam(train)=11,972
+
+  positive-class weight redistribution (total mass preserved):
+    singleton      $  0.02   7,987 spam  baseline w=1.000  ->  PriceLoss w=1.407
+    fresh_multi    $  0.10   2,455 spam  baseline w=1.000  ->  PriceLoss w=0.281
+    established    $  1.00   1,478 spam  baseline w=1.000  ->  PriceLoss w=0.028
+    cultivated     $ 20.00      52 spam  baseline w=1.000  ->  PriceLoss w=0.001
+
+==============================================================================
+  PRICE MULTIPLIER AT MATCHED ACHIEVED ALPHA
+==============================================================================
+  detector                  AUC          a=0.001          a=0.005           a=0.01           a=0.05
+  -------------------------------------------------------------------------------------------------
+  LogisticRegression     0.7383     1.005x@0.001     1.026x@0.005     1.055x@0.010     1.203x@0.050   [baseline]
+                         0.7373     1.005x@0.001     1.026x@0.005     1.055x@0.010     1.217x@0.050   [PriceLoss]
+
+  DecisionTree(d=6)      0.7385     0.999x@0.001     1.031x@0.007     1.096x@0.018     1.495x@0.105   [baseline]
+                         0.7406     1.034x@0.007     1.034x@0.007     1.099x@0.017     1.237x@0.056   [PriceLoss]
+
+  RandomForest           0.7502     1.006x@0.001     1.030x@0.005     1.060x@0.010     1.240x@0.050   [baseline]
+                         0.7507     1.005x@0.001     1.031x@0.005     1.060x@0.010     1.249x@0.050   [PriceLoss]
+
+  GradientBoosting       0.7476     1.001x@0.001     1.021x@0.005     1.054x@0.010     1.255x@0.054   [baseline]
+                         0.7481     1.005x@0.001     1.027x@0.005     1.060x@0.010     1.256x@0.051   [PriceLoss]
+
+==============================================================================
+  DID PRICELOSS BUY ANYTHING?
+==============================================================================
+  Reported as the ABSOLUTE change in the multiplier.  A ratio of
+  gains-above-1.0 is degenerate here: baseline multipliers sit at
+  1.000-1.06x, so dividing by (b - 1) explodes without meaning.
+
+    alpha=0.001   median delta +0.0098x   range [-0.0002, +0.0350]
+    alpha=0.005   median delta +0.0027x   range [+0.0006, +0.0059]
+    alpha=0.01    median delta +0.0022x   range [+0.0002, +0.0057]
+    alpha=0.05    median delta -0.0583x   range [-0.2579, +0.0147]
+
+  AUC cost of the transplant:
+    LogisticRegression     0.7383 -> 0.7373 (-0.0011)
+    DecisionTree(d=6)      0.7385 -> 0.7406 (+0.0021)
+    RandomForest           0.7502 -> 0.7507 (+0.0005)
+    GradientBoosting       0.7476 -> 0.7481 (+0.0005)
+
+  per-class survival at alpha=0.01 (fraction of class-k spam surviving):
+    detector               variant       singleton  fresh_multi  established   cultivated
+    LogisticRegression     baseline          0.938        0.998        1.000        0.000
+    LogisticRegression     PriceLoss         0.938        1.000        1.000        0.000
+    DecisionTree(d=6)      baseline          0.896        0.995        0.994        0.000
+    DecisionTree(d=6)      PriceLoss         0.894        0.999        0.996        0.000
+    RandomForest           baseline          0.934        1.000        1.000        0.000
+    RandomForest           PriceLoss         0.934        1.000        1.000        0.000
+    GradientBoosting       baseline          0.939        0.998        0.998        0.000
+    GradientBoosting       PriceLoss         0.934        1.000        1.000        0.000
+
+  CEP at alpha=0.01:
+    LogisticRegression     $ 0.0213 -> $ 0.0213  (1.00x)
+    DecisionTree(d=6)      $ 0.0223 -> $ 0.0224  (1.00x)
+    RandomForest           $ 0.0214 -> $ 0.0214  (1.00x)
+    GradientBoosting       $ 0.0213 -> $ 0.0214  (1.01x)

@@ -1,0 +1,5 @@
+closed-form check, as priced: {'price-weighted': 117.15830115830116, 'capped': 23.482625482625483, 'threshold': 23.166023166023166}
+price-weighted         farmed $0.02: 0.12x   aged break-even: 0.16187500080093745   labour break-even: $2.797
+capped                 farmed $0.02: 0.47x   aged break-even: 0.0424590165168047   labour break-even: $0.853
+threshold              farmed $0.02: 0.46x   aged break-even: 0.043166667241603146   labour break-even: $0.826
+price-weighted floor   farmed $0.02: 0.56x   aged break-even: 0.035724137946963316   labour break-even: $0.082

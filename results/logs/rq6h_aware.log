@@ -1,0 +1,9 @@
+aware: as priced                             mean $2.59  price-weighted $303.44 (117.16x)  capped $60.82 (23.48x)  Schweppe b=0.5 $42.64 (16.46x)  threshold $60.00 (23.17x)
+aware: cultivated $5                         mean $2.59  price-weighted $80.00 (30.89x)  capped $60.82 (23.48x)  Schweppe b=0.5 $42.64 (16.46x)  threshold $60.00 (23.17x)
+aware: cultivated $1                         mean $2.59  price-weighted $16.00 (6.18x)  capped $60.82 (23.48x)  Schweppe b=0.5 $35.83 (13.83x)  threshold $60.00 (23.17x)
+aware: established $0.10                     mean $2.59  price-weighted $30.40 (11.74x)  capped $6.10 (2.36x)  Schweppe b=0.5 $5.90 (2.28x)  threshold $6.00 (2.32x)
+aware: all aged $0.10                        mean $2.59  price-weighted $1.60 (0.62x)  capped $6.10 (2.36x)  Schweppe b=0.5 $4.35 (1.68x)  threshold $6.00 (2.32x)
+aware: labour $0.10                          mean $15.54  price-weighted $321.60 (20.69x)  capped $67.10 (4.32x)  Schweppe b=0.5 $64.90 (4.18x)  threshold $66.00 (4.25x)
+aware: labour $1.00                          mean $132.09  price-weighted $336.00 (2.54x)  capped $122.00 (0.92x)  Schweppe b=0.5 $118.00 (0.89x)  threshold $120.00 (0.91x)
+aware floor: as priced                       mean $2.59  price-weighted $7.21 (2.78x)  capped $7.21 (2.78x)  Schweppe b=0.5 $8.08 (3.12x)  threshold $6.00 (2.32x)
+wrote results/rq6f_results.json

@@ -1,0 +1,105 @@
+{
+ "n_items": 150,
+ "class_share_end": [
+  0.24997018282189773,
+  0.15334548738307408,
+  0.46015573086163125,
+  0.13652859893339694
+ ],
+ "class_share_pit": [
+  0.40362236117973793,
+  0.18941575369307048,
+  0.3592032850011075,
+  0.047758600126084065
+ ],
+ "rows": {
+  "end of window | anchored": {
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 309.85,
+    "unreachable": 0.006666666666666667
+   },
+   "capped": {
+    "price": 64.22,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 47.1,
+    "unreachable": 0.02
+   },
+   "threshold": {
+    "price": 61.0,
+    "unreachable": 0.0
+   }
+  },
+  "end of window | validated floor": {
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 9.16,
+    "unreachable": 0.0
+   },
+   "capped": {
+    "price": 9.16,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 10.41,
+    "unreachable": 0.24
+   },
+   "threshold": {
+    "price": 6.1000000000000005,
+    "unreachable": 0.0
+   }
+  },
+  "point in time | anchored": {
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 150.74,
+    "unreachable": 0.0
+   },
+   "capped": {
+    "price": 48.99,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 35.82,
+    "unreachable": 0.03333333333333333
+   },
+   "threshold": {
+    "price": 46.0,
+    "unreachable": 0.0
+   }
+  },
+  "point in time | validated floor": {
+   "mean": {
+    "price": 2.59,
+    "unreachable": 0.0
+   },
+   "price-weighted": {
+    "price": 7.48,
+    "unreachable": 0.0
+   },
+   "capped": {
+    "price": 7.48,
+    "unreachable": 0.0
+   },
+   "Schweppe b=0.5": {
+    "price": 8.3,
+    "unreachable": 0.21333333333333335
+   },
+   "threshold": {
+    "price": 4.6000000000000005,
+    "unreachable": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "n_businesses": 881,
+ "voice_share": {
+  "singleton": {
+   "review_share": 0.2558424667951715,
+   "weight_share": 0.0016108464704660194
+  },
+  "fresh_multi": {
+   "review_share": 0.15324660812559945,
+   "weight_share": 0.0048243898071786044
+  },
+  "established": {
+   "review_share": 0.455903304807755,
+   "weight_share": 0.14352391114398572
+  },
+  "cultivated": {
+   "review_share": 0.13500762027147412,
+   "weight_share": 0.8500408525783695
+  }
+ },
+ "shift_mean": -0.14475647665127225,
+ "shift_p5": -0.5215612048350513,
+ "shift_p95": 0.13370963264550717,
+ "share_down_quarter_star": 0.2292849035187287,
+ "spearman_cheapshare_shift": -0.24132408308404152
+}

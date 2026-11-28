@@ -1,0 +1,37 @@
+{
+ "n_businesses": 881,
+ "n_cost_subset": 120,
+ "settings": {
+  "capped": {
+   "signed_mean": -0.06569373767677543,
+   "abs_mean": 0.08961320989051379,
+   "abs_p95": 0.2438998559688219,
+   "share_abs_gt_025": 0.04880817253121453,
+   "spearman_cheap_shift": -0.3398214471819392,
+   "cost_03": 49.120000000000005,
+   "weight_share_new_accounts": 0.016230157124658754,
+   "review_share_new_accounts": 0.45202358199849346
+  },
+  "price-weighted": {
+   "signed_mean": -0.14700966322905906,
+   "abs_mean": 0.18746335566498112,
+   "abs_p95": 0.5464234104046248,
+   "share_abs_gt_025": 0.24971623155505107,
+   "spearman_cheap_shift": -0.24354260366306496,
+   "cost_03": 239.01,
+   "weight_share_new_accounts": 0.0028923931283664217,
+   "review_share_new_accounts": 0.45202358199849346
+  },
+  "threshold": {
+   "signed_mean": -0.06884431474150672,
+   "abs_mean": 0.09381441791454898,
+   "abs_p95": 0.2605198019801982,
+   "share_abs_gt_025": 0.06129398410896708,
+   "spearman_cheap_shift": -0.34436102575972966,
+   "cost_03": 49.0,
+   "weight_share_new_accounts": 0.0,
+   "review_share_new_accounts": 0.45202358199849346
+  }
+ },
+ "mean_cost_03": 1.74
+}

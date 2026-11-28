@@ -1,0 +1,7 @@
+class shares end-of-window [0.24997018282189773, 0.15334548738307408, 0.46015573086163125, 0.13652859893339694]
+class shares point-in-time [0.40362236117973793, 0.18941575369307048, 0.3592032850011075, 0.047758600126084065]
+end of window  anchored         mean $2.59  price-weighted $309.85 (119.6x)  capped $64.22 (24.8x)  Schweppe b=0.5 $47.10 (18.2x)  threshold $61.00 (23.6x)
+end of window  validated floor  mean $2.59  price-weighted $9.16 (3.5x)  capped $9.16 (3.5x)  Schweppe b=0.5 $10.41 (4.0x)  threshold $6.10 (2.4x)
+point in time  anchored         mean $2.59  price-weighted $150.74 (58.2x)  capped $48.99 (18.9x)  Schweppe b=0.5 $35.82 (13.8x)  threshold $46.00 (17.8x)
+point in time  validated floor  mean $2.59  price-weighted $7.48 (2.9x)  capped $7.48 (2.9x)  Schweppe b=0.5 $8.30 (3.2x)  threshold $4.60 (1.8x)
+wrote results/rq6g_results.json

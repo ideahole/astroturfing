@@ -1,0 +1,162 @@
+PRICETAG -- numerical verification of the paper's closed forms
+Every closed form is cross-checked against an assumption-free search.
+
+==============================================================================
+Proposition 2 -- price of shifting an arithmetic mean
+==============================================================================
+  closed form  cmp = c_min * ceil(n*delta / (r_max - mu - delta))
+  checked against exact best-first search over purchase vectors
+
+  [PASS] n= 20 mu=4.0 delta=0.2  --  closed=$0.1000  search=$0.1000  bought={'cheap': 5, 'mid': 0, 'dear': 0}
+  [PASS] n= 20 mu=4.2 delta=0.3  --  closed=$0.2400  search=$0.2400  bought={'cheap': 12, 'mid': 0, 'dear': 0}
+  [PASS] n= 30 mu=3.5 delta=0.5  --  closed=$0.3000  search=$0.3000  bought={'cheap': 15, 'mid': 0, 'dear': 0}
+  [PASS] n= 40 mu=4.5 delta=0.2  --  closed=$0.5400  search=$0.5400  bought={'cheap': 27, 'mid': 0, 'dear': 0}
+  [PASS] n= 25 mu=3.0 delta=1.0  --  closed=$0.5000  search=$0.5000  bought={'cheap': 25, 'mid': 0, 'dear': 0}
+  [PASS] n= 35 mu=4.6 delta=0.15  --  closed=$0.4200  search=$0.4200  bought={'cheap': 21, 'mid': 0, 'dear': 0}
+  [PASS] Proposition 2 overall
+
+==============================================================================
+No-arbitrage condition -- why aggregation weights must BE prices
+==============================================================================
+  under uniform weights, influence per dollar scales as 1/c, so the
+  cheapest class is better by c_max/c_min;
+  under price weights it is 1/(W+c), leaving only an O(c/W) residual.
+
+   n honest   uniform spread   price-weighted spread
+  --------- ---------------- -----------------------
+         40           1,312x                 1.6552x
+        200           1,312x                 1.1311x
+      1,000           1,312x                 1.0262x
+      5,000           1,312x                 1.0052x
+  [PASS] uniform weights leave an arbitrage of size c_max/c_min  --  observed 1,312x vs c_max/c_min = 1,312x
+  [PASS] price weights collapse the arbitrage to an O(c/W) residual  --  1.655x at n=40, decaying to 1.0052x at n=5000 (vs 1,312x uniform)
+
+  The residual is exactly why clipping is not redundant with weighting:
+  weighting removes the first-order arbitrage, clipping bounds the rest.
+
+==============================================================================
+Worth-condition -- when is a detector worth deploying?
+==============================================================================
+  CMP(g o f) = CMP(f) * (1 - alpha) * CEP(g) / c_min
+  worth-condition:  CEP(g)/c_min > 1/(1-alpha)
+  closed form checked against search on the post-filter instance
+
+  undefended CMP (n=40, mu=4.0, delta=0.3) = $0.3600
+
+  [PASS] strong detector (catches 90% of cheap)  --  alpha=0.05 CEP=$0.2000 CEP/c_min=  10.00 1/(1-a)=1.053 -> predicted HELPS; closed=$3.4200 search=$3.4000 (9.444x undefended, confirmed)
+  [PASS] perfect on cheap, blind elsewhere      --  alpha=0.05 CEP=$1.0000 CEP/c_min=  50.00 1/(1-a)=1.053 -> predicted HELPS; closed=$17.1000 search=$17.0000 (47.222x undefended, confirmed)
+  [PASS] leaky detector (cheap always passes)   --  alpha=0.05 CEP=$0.0200 CEP/c_min=   1.00 1/(1-a)=1.053 -> predicted HURTS; closed=$0.3420 search=$0.3400 (0.944x undefended, confirmed)
+  [PASS] leaky + high false-positive rate       --  alpha=0.20 CEP=$0.0200 CEP/c_min=   1.00 1/(1-a)=1.250 -> predicted HURTS; closed=$0.2880 search=$0.2800 (0.778x undefended, confirmed)
+  [PASS] moderate (catches 50% of cheap)        --  alpha=0.10 CEP=$0.0400 CEP/c_min=   2.00 1/(1-a)=1.111 -> predicted HELPS; closed=$0.6480 search=$0.6400 (1.778x undefended, confirmed)
+  [PASS] worth-condition overall
+
+  2 of 5 detector configurations make the
+  platform STRICTLY LESS secure, confirmed by exact attack search.
+  In each, the detector's recall on the cheapest class is below its
+  false-positive rate on honest evidence -- accuracy elsewhere is
+  irrelevant, exactly as the worth-condition predicts.
+
+  Necessary form of the condition, restated:
+    recall on the CHEAPEST attack class must exceed the
+    false-positive rate on honest evidence  (1 - s_cheapest > alpha).
+    strong detector (catches 90% of cheap): recall_cheap=0.90 vs alpha=0.05 -> necessary=True, full=True  [consistent]
+    perfect on cheap, blind elsewhere    : recall_cheap=1.00 vs alpha=0.05 -> necessary=True, full=True  [consistent]
+    leaky detector (cheap always passes) : recall_cheap=0.00 vs alpha=0.05 -> necessary=False, full=False  [consistent]
+    leaky + high false-positive rate     : recall_cheap=0.00 vs alpha=0.20 -> necessary=False, full=False  [consistent]
+    moderate (catches 50% of cheap)      : recall_cheap=0.50 vs alpha=0.10 -> necessary=True, full=True  [consistent]
+
+==============================================================================
+The price-fidelity frontier
+==============================================================================
+  fidelity = RMSE of the estimate against the known latent quality
+  price    = exact minimum-cost attack to shift the output by 0.3
+
+  aggregator                 RMSE        CMP ($)  vs mean: RMSE      price
+  ---------------------- -------- -------------- -------------- ----------
+  mean                     0.1233           0.32          1.00x       1.0x
+  median                   0.1608           0.28          1.30x       0.9x
+  trimmed_mean             0.1330           0.22          1.08x       0.7x
+  price_weighted_mean      0.2132         103.96          1.73x     324.9x
+  mallows b=2.0            0.2212         103.96          1.79x     324.9x
+  mallows b=0.8            0.2335          81.32          1.89x     254.1x
+  schweppe b=500           0.1212           0.32          0.98x       1.0x
+  schweppe b=50            0.1265           0.30          1.03x       0.9x
+  schweppe b=5             0.1737           0.84          1.41x       2.6x
+  schweppe b=0.5           0.2038           7.32          1.65x      22.9x
+  [PASS] the frontier is a real trade-off (no aggregator wins both axes)  --  best RMSE 0.1212 and best price $104 held by different aggregators
+  [PASS] price-aware aggregation buys orders of magnitude of price per unit fidelity  --  price_weighted_mean: 325x the price of the mean for 1.73x its RMSE
+  [PASS] V*(b) is decreasing in b, as the frontier claim states  --  RMSE 0.1212 -> 0.1265 -> 0.1737 -> 0.2038  as b goes 500 -> 0.5
+  [PASS] the best price-aware setting far exceeds the best price-blind one  --  best price-aware $103.96 vs best price-blind $0.32  (325x)
+  [PASS] Mallows (price as weight) beats Schweppe (price as clip) on the frontier  --  at comparable RMSE (0.2212 vs 0.2038): Mallows $103.96 vs Schweppe $7.32 (14.2x)
+
+  Why: the manipulation price depends on the DENOMINATOR as well as
+  the influence bound.  Mallows keeps price weighting, so the honest
+  total weight is dominated by expensive-provenance evidence; Schweppe
+  sets every weight to 1 and keeps only the clip, discarding exactly
+  the term that was buying the price.  Both bound influence-per-dollar
+  by b, so a GES-only argument cannot distinguish them -- which is why
+  The frontier optimality claim needs a program in (V, kappa),
+  not in (V, GES).  Treat it as OPEN until that derivation is redone.
+  [PASS] classical robust statistics buy NO manipulation price  --  median $0.28 vs mean $0.32; trimmed_mean $0.22 vs mean $0.32
+
+  Note the last line.  The median and the trimmed mean have breakdown
+  points of 50% and 20% -- in COUNTS.  Against an adversary paying
+  $0.02 per action they are no better than the arithmetic mean, and
+  here they are worse, because trimming discards honest evidence that
+  was itself providing the price.  Breakdown points are the wrong
+  currency; this is the paper's thesis, measured on the first try.
+
+==============================================================================
+Invariance to price misspecification
+==============================================================================
+  rescaling every price by rho rescales CMP by rho and preserves
+  the ORDERING of items by certified price.
+
+  certified price at rho=1 (verified-purchase-only platform):
+    niche book           $        127.44
+    cheap phone case     $        213.60
+    mid-range headset    $      8,661.60
+    laptop               $  1,265,616.00
+  [PASS] rho=   0.1  --  ordering preserved=True, exact rho-scaling=True
+  [PASS] rho=   0.5  --  ordering preserved=True, exact rho-scaling=True
+  [PASS] rho=   2.0  --  ordering preserved=True, exact rho-scaling=True
+  [PASS] rho=  10.0  --  ordering preserved=True, exact rho-scaling=True
+  [PASS] rho= 100.0  --  ordering preserved=True, exact rho-scaling=True
+  [PASS] price invariance overall
+
+==============================================================================
+Price collapse from crowd aggregation to retrieval
+==============================================================================
+  crowd:  Theta(c * n)      retrieval:  Theta(c * k), flat in n
+
+  price of one verified-purchase review on a $20 item = $26.24   [He et al., Marketing Science 2022: refund + $6.24 commission]
+  price of one indexed web document                = $1.00
+
+   n reviews       CMP rating   CMP answer (k=5)      ratio
+  ---------- ---------------- ------------------ ----------
+          10 $            157 $                3        52x
+         100 $          1,574 $                3       525x
+       1,000 $         15,744 $                3     5,248x
+      10,000 $        157,440 $                3    52,480x
+     100,000 $      1,574,400 $                3   524,800x
+  [PASS] retrieval price is flat in corpus size  --  CMP(answer) = $3.00 regardless of n
+  [PASS] collapse exceeds 3 orders of magnitude at n>=1000  --  n=1,000 -> 5,248x cheaper to move the answer than the rating
+
+==============================================================================
+Recency and personalisation discounts
+==============================================================================
+  discount factor = n / n_eff
+
+    n=  100  age span=  1000d  half-life=   30d  ->  n_eff=     1.8   discount=   56.1x
+    n= 1000  age span=  2000d  half-life=   30d  ->  n_eff=    20.6   discount=   48.5x
+    n=  100  age span=  1000d  half-life=   90d  ->  n_eff=    12.9   discount=    7.7x
+    n= 1000  age span=  2000d  half-life=   90d  ->  n_eff=    57.0   discount=   17.6x
+    n=  100  age span=  1000d  half-life=  365d  ->  n_eff=    44.2   discount=    2.3x
+    n= 1000  age span=  2000d  half-life=  365d  ->  n_eff=   256.4   discount=    3.9x
+  [PASS] recency weighting materially discounts the attack  --  7.8x cheaper under a 90-day half-life
+
+==============================================================================
+SUMMARY
+==============================================================================
+  30 / 30 checks passed
+  All theorem checks agree with exact search.

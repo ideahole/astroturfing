@@ -1,0 +1,10 @@
+[Appliances seller-net] draw 0 done
+[Appliances seller-net] draw 1 done
+[Appliances seller-net] draw 2 done
+  mean                              $9.45 unreachable 17.8%
+  median                  unreachable/cap unreachable 89.8%
+  trimmed_mean            unreachable/cap unreachable 71.1%
+  price_weighted_mean             $248.10 unreachable 18.7%
+  mallows b=0.8           unreachable/cap unreachable 56.0%
+  schweppe b=1                     $53.77 unreachable 35.3%
+  verified-only mean              $250.61 unreachable 18.7%

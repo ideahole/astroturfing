@@ -1,0 +1,322 @@
+{
+ "n_items": 150,
+ "ablation": {
+  "anchored": {
+   "weights": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "price": 309.85,
+   "unreachable": 0.006666666666666667
+  },
+  "three-rung": {
+   "weights": [
+    0.02,
+    0.02,
+    1.0,
+    20.0
+   ],
+   "price": 308.45000000000005,
+   "unreachable": 0.006666666666666667
+  },
+  "geometric": {
+   "weights": [
+    0.02,
+    0.2,
+    2.0,
+    20.0
+   ],
+   "price": 185.8,
+   "unreachable": 0.006666666666666667
+  },
+  "cultivated $50": {
+   "weights": [
+    0.02,
+    0.1,
+    1.0,
+    50.0
+   ],
+   "price": 290.0,
+   "unreachable": 0.013333333333333334
+  },
+  "cultivated $5": {
+   "weights": [
+    0.02,
+    0.1,
+    1.0,
+    5.0
+   ],
+   "price": 119.79,
+   "unreachable": 0.0
+  },
+  "two-rung": {
+   "weights": [
+    0.02,
+    0.02,
+    1.0,
+    1.0
+   ],
+   "price": 61.96,
+   "unreachable": 0.0
+  },
+  "compressed": {
+   "weights": [
+    0.5,
+    0.75,
+    1.0,
+    2.0
+   ],
+   "price": 4.4399999999999995,
+   "unreachable": 0.0
+  },
+  "uniform": {
+   "weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "price": 2.59,
+   "unreachable": 0.0
+  },
+  "reversed": {
+   "weights": [
+    20.0,
+    1.0,
+    0.1,
+    0.02
+   ],
+   "price": 0.84,
+   "unreachable": 0.03333333333333333
+  }
+ },
+ "misspec": {
+  "as anchored": {
+   "true": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "price-weighted": {
+    "price": 309.85,
+    "bound": 309.8415049974772,
+    "max_gap_over_bound": 0.04239528882544619,
+    "min_gap_over_bound": 1.229305962624494e-05
+   },
+   "capped": {
+    "price": 64.22,
+    "bound": 64.21158946468523,
+    "max_gap_over_bound": 0.019726027397251045,
+    "min_gap_over_bound": 3.188596080150319e-05
+   },
+   "Schweppe b=0.5": {
+    "price": 47.1,
+    "bound": null,
+    "max_gap_over_bound": null,
+    "min_gap_over_bound": null
+   }
+  },
+  "cultivated rents at $5": {
+   "true": [
+    0.02,
+    0.1,
+    1.0,
+    5.0
+   ],
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "price-weighted": {
+    "price": 80.0,
+    "bound": 77.4603762493693,
+    "max_gap_over_bound": 4.913036724449595,
+    "min_gap_over_bound": 0.014423348655849821
+   },
+   "capped": {
+    "price": 64.22,
+    "bound": 64.21158946468523,
+    "max_gap_over_bound": 0.019726027397251045,
+    "min_gap_over_bound": 3.188596080150319e-05
+   },
+   "Schweppe b=0.5": {
+    "price": 47.1,
+    "bound": null,
+    "max_gap_over_bound": null,
+    "min_gap_over_bound": null
+   }
+  },
+  "cultivated rents at $1": {
+   "true": [
+    0.02,
+    0.1,
+    1.0,
+    1.0
+   ],
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "price-weighted": {
+    "price": 16.0,
+    "bound": 15.49207524987386,
+    "max_gap_over_bound": 0.9826073448899191,
+    "min_gap_over_bound": 0.0028846697311708525
+   },
+   "capped": {
+    "price": 64.22,
+    "bound": 64.21158946468523,
+    "max_gap_over_bound": 0.019726027397251045,
+    "min_gap_over_bound": 3.188596080150319e-05
+   },
+   "Schweppe b=0.5": {
+    "price": 38.93,
+    "bound": null,
+    "max_gap_over_bound": null,
+    "min_gap_over_bound": null
+   }
+  },
+  "established at $0.10": {
+   "true": [
+    0.02,
+    0.1,
+    0.1,
+    20.0
+   ],
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "price-weighted": {
+    "price": 31.050000000000004,
+    "bound": 30.98415049974772,
+    "max_gap_over_bound": 0.09967733080618668,
+    "min_gap_over_bound": 0.0013171882307574379
+   },
+   "capped": {
+    "price": 6.45,
+    "bound": 6.4211589464685215,
+    "max_gap_over_bound": 0.09987370462386735,
+    "min_gap_over_bound": 0.0001023298309759113
+   },
+   "Schweppe b=0.5": {
+    "price": 6.300000000000001,
+    "bound": null,
+    "max_gap_over_bound": null,
+    "min_gap_over_bound": null
+   }
+  },
+  "all aged accounts $0.10": {
+   "true": [
+    0.02,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "price-weighted": {
+    "price": 1.6,
+    "bound": 1.549207524987386,
+    "max_gap_over_bound": 0.09826073448899192,
+    "min_gap_over_bound": 0.00028846697311712965
+   },
+   "capped": {
+    "price": 6.45,
+    "bound": 6.4211589464685215,
+    "max_gap_over_bound": 0.09987370462386735,
+    "min_gap_over_bound": 0.0001023298309759113
+   },
+   "Schweppe b=0.5": {
+    "price": 4.6000000000000005,
+    "bound": null,
+    "max_gap_over_bound": null,
+    "min_gap_over_bound": null
+   }
+  },
+  "every account $0.02": {
+   "true": [
+    0.02,
+    0.02,
+    0.02,
+    0.02
+   ],
+   "sheet": [
+    0.02,
+    0.1,
+    1.0,
+    20.0
+   ],
+   "price-weighted": {
+    "price": 0.32,
+    "bound": 0.3098415049974772,
+    "max_gap_over_bound": 0.019652146897798373,
+    "min_gap_over_bound": 5.769339462340095e-05
+   },
+   "capped": {
+    "price": 1.29,
+    "bound": 1.2842317892937043,
+    "max_gap_over_bound": 0.019974740924771694,
+    "min_gap_over_bound": 2.0465966195148955e-05
+   },
+   "Schweppe b=0.5": {
+    "price": 0.92,
+    "bound": null,
+    "max_gap_over_bound": null,
+    "min_gap_over_bound": null
+   }
+  },
+  "validated floor": {
+   "true": [
+    0.02,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "sheet": [
+    0.02,
+    0.1,
+    0.1,
+    0.1
+   ],
+   "price-weighted": {
+    "price": 9.16,
+    "bound": 9.150960994997522,
+    "max_gap_over_bound": 0.0199592412603824,
+    "min_gap_over_bound": 4.4241262280309e-05
+   },
+   "capped": {
+    "price": 9.16,
+    "bound": 9.150960994997522,
+    "max_gap_over_bound": 0.0199592412603824,
+    "min_gap_over_bound": 4.4241262280309e-05
+   },
+   "Schweppe b=0.5": {
+    "price": 10.41,
+    "bound": null,
+    "max_gap_over_bound": null,
+    "min_gap_over_bound": null
+   }
+  }
+ },
+ "mean_price": 2.59
+}
